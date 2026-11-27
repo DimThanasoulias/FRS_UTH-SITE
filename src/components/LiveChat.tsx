@@ -33,6 +33,7 @@ import AdminModal from "./LazyAdminModal";
 import GifPicker from "./GifPicker";
 import ImageModal from "./ImageModal";
 import ChatMedia from "./ChatMedia";
+import { getDisplayedPresenceCount } from "../lib/presenceCount";
 import { compressImage, formatFileSize } from "../lib/imageCompression";
 import { uploadImageToR2, triggerR2Cleanup } from "../lib/r2Upload";
 
@@ -392,12 +393,7 @@ export default function LiveChat({
 
       const now = Date.now() + serverTimeOffset;
       // Allow for background timer throttling while still expiring abandoned entries.
-      const count = Object.entries(presence ?? {}).filter(([key, record]) =>
-        !key.startsWith("site_") &&
-        record?.online === true &&
-        typeof record.lastSeen === "number" &&
-        now - record.lastSeen < 120_000
-      ).length;
+      const count = getDisplayedPresenceCount(presence, now);
       setOnlineCount(count);
     };
 
