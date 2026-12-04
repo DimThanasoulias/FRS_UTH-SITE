@@ -36,7 +36,7 @@ const KNOWN_PRESETS: Record<string, { name: string; category: string }> = {
   "imposters.png": { name: "Οι Ιμπόστερς", category: "Talk & Trivia" },
   "enimerosi-vouzas.jpg": { name: "Ενημέρωση με την Βούζα", category: "News & Talk" },
   "enimerosi-vouza.jpg": { name: "Ενημέρωση με την Βούζα", category: "News & Talk" },
-  "aoratos-interview.png": { name: "AORATOS INTERVIEW", category: "Interview & Special" }
+  "askioannina-interview.jpg": { name: "ASKIOANNINA INTERVIEW", category: "Interview & Special" }
 };
 
 function formatImageTitle(fileName: string): string {
@@ -234,7 +234,7 @@ export const WEEKLY_SCHEDULE_EN: DayProgram[] = [
         host: "SEVDALESH",
         tags: ["Interview", "Music", "Special"],
         description: "",
-        image: "/shows/aoratos-interview.png",
+        image: "/shows/askioannina-interview.jpg",
         hidden: false
       },
       {
@@ -448,7 +448,7 @@ export const WEEKLY_SCHEDULE_GR: DayProgram[] = [
         host: "SEVDALESH",
         tags: ["Interview", "Music", "Special"],
         description: "",
-        image: "/shows/aoratos-interview.png",
+        image: "/shows/askioannina-interview.jpg",
         hidden: false
       },
       {
@@ -623,7 +623,7 @@ export const SHOWS_DESCRIPTIONS_EN: ShowDescription[] = [
     host: "SEVDALESH",
     description: "",
     tags: ["Interview", "Music", "Special"],
-    image: "/shows/aoratos-interview.png"
+    image: "/shows/askioannina-interview.jpg"
   }
 ];
 
@@ -754,7 +754,7 @@ export const SHOWS_DESCRIPTIONS_GR: ShowDescription[] = [
     host: "SEVDALESH",
     description: "",
     tags: ["Interview", "Music", "Special"],
-    image: "/shows/aoratos-interview.png"
+    image: "/shows/askioannina-interview.jpg"
   }
 ];
 
