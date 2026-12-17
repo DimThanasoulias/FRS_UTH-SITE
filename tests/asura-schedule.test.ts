@@ -18,12 +18,14 @@ const showIds: Record<number, string> = {
   13236: 'show-blonde-girls-gone-wild', 13447: 'show-argorythmoi',
 };
 const weekdays = ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
-const expected = events.map(event => {
+// Coohsins replaces the former Thursday Akoume Kai Den Krinoume slot.
+const expected = events.filter(event => event.id !== 12588).map(event => {
   const start = new Date(event.start);
   const weekday = new Intl.DateTimeFormat('en-GB', {weekday:'short',timeZone:'Europe/Athens'}).format(start);
   return { id: showIds[event.id], day: weekdays.indexOf(weekday), time: `${event.start.slice(11,16)} - ${event.end.slice(11,16)}` };
 });
 // Editorial exceptions: visible shows retained or added outside Asura fixture.
+expected.push({id: 'show-coohsins', day: 3, time: '20:00 - 21:00'});
 expected.push({id: 'show-imposters', day: 0, time: '19:00 - 20:00'});
 expected.push({id: 'show-high-fidelity', day: 0, time: '20:00 - 21:00'});
 expected.push({id: 'show-pick-up', day: 0, time: '21:00 - 22:00'});

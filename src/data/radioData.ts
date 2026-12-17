@@ -15,6 +15,7 @@ export interface GalleryImage {
 
 // Known curated names & categories for default images
 const KNOWN_PRESETS: Record<string, { name: string; category: string }> = {
+  "coohsins.png": { name: "(Cooh)sins", category: "Anime, Gaming & Talk" },
   "vinyl.jpg": { name: "Vinyl Player & LP", category: "Μουσική Ροή" },
   "studio.jpg": { name: "Radio Studio & Mic", category: "Broadcast" },
   "on-air.png": { name: "On Air Neon & Mixer", category: "Live Studio" },
@@ -202,14 +203,14 @@ export const WEEKLY_SCHEDULE_EN: DayProgram[] = [
         hidden: false
       },
       {
-        id: "show-akoume-kai-den-krinoume",
-        title: "Akoume Kai Den Krinoume",
-        time: "20:00 - 22:00",
-        host: "Akoume Kai Den Krinoume",
-        tags: ["News", "Gossip", "RapTrap", "Viral"],
-        description: "News, gossip, laughs, and music — all in one! From daily top stories and viral trends to showbiz, celebrity gossip, and rap & trap from Greece and abroad. You comment, we speak on air! 💬📻",
-        image: "/shows/akoume-kai-den-krinoume.jpg",
-        hidden: false
+        id: "show-coohsins",
+        title: "(Cooh)sins",
+        time: "20:00 - 21:00",
+        host: "(Cooh)sins",
+        description: "Ένα doomcore yaoi fanfic 3 φυλων που μιλανε για anime video games μουσικη ταινιες. Η εκπομπη περιεχει πολύ larp. Everything everywhere all at once.",
+        tags: ["Anime", "VideoGames", "Music", "Movies", "LARP"],
+        hidden: false,
+        image: "/shows/coohsins.png"
       },
       {
         id: "show-all-panic-no-disco",
@@ -416,14 +417,14 @@ export const WEEKLY_SCHEDULE_GR: DayProgram[] = [
         hidden: false
       },
       {
-        id: "show-akoume-kai-den-krinoume",
-        title: "Ακούμε και δεν κρίνουμε",
-        time: "20:00 - 22:00",
-        host: "Ακούμε και δεν κρίνουμε",
-        tags: ["News", "Gossip", "RapTrap", "Viral"],
-        description: "🎙️ News, gossip, γέλιο και μουσική — όλα σε ένα!\n\nΑπό τα πιο ενδιαφέροντα νέα της ημέρας και τα viral της επικαιρότητας, μέχρι showbiz, gossip και rap & trap από Ελλάδα και εξωτερικό. 🌎🔥\n\nΕσείς σχολιάζετε, εμείς… τα λέμε στον αέρα! 💬📻",
-        image: "/shows/akoume-kai-den-krinoume.jpg",
-        hidden: false
+        id: "show-coohsins",
+        title: "(Cooh)sins",
+        time: "20:00 - 21:00",
+        host: "(Cooh)sins",
+        description: "Ένα doomcore yaoi fanfic 3 φυλων που μιλανε για anime video games μουσικη ταινιες. Η εκπομπη περιεχει πολύ larp. Everything everywhere all at once.",
+        tags: ["Anime", "VideoGames", "Music", "Movies", "LARP"],
+        hidden: false,
+        image: "/shows/coohsins.png"
       },
       {
         id: "show-all-panic-no-disco",
@@ -546,12 +547,12 @@ export const SHOWS_DESCRIPTIONS_EN: ShowDescription[] = [
     image: "/shows/laz-and-stol-show.png"
   },
   {
-    id: "show-akoume-kai-den-krinoume",
-    title: "Akoume Kai Den Krinoume",
-    host: "Akoume Kai Den Krinoume",
-    description: "News, gossip, laughs, and music — all in one! From daily top stories and viral trends to showbiz, celebrity gossip, and rap & trap from Greece and abroad. You comment, we speak on air! 💬📻",
-    tags: ["News", "Gossip", "RapTrap", "Viral"],
-    image: "/shows/akoume-kai-den-krinoume.jpg"
+    id: "show-coohsins",
+    title: "(Cooh)sins",
+    host: "(Cooh)sins",
+    description: "Ένα doomcore yaoi fanfic 3 φυλων που μιλανε για anime video games μουσικη ταινιες. Η εκπομπη περιεχει πολύ larp. Everything everywhere all at once.",
+    tags: ["Anime", "VideoGames", "Music", "Movies", "LARP"],
+    image: "/shows/coohsins.png"
   },
   {
     id: "show-gkomenes-fanky",
@@ -677,12 +678,12 @@ export const SHOWS_DESCRIPTIONS_GR: ShowDescription[] = [
     image: "/shows/laz-and-stol-show.png"
   },
   {
-    id: "show-akoume-kai-den-krinoume",
-    title: "Ακούμε και δεν κρίνουμε",
-    host: "Ακούμε και δεν κρίνουμε",
-    description: "🎙️ News, gossip, γέλιο και μουσική — όλα σε ένα!\n\nΑπό τα πιο ενδιαφέροντα νέα της ημέρας και τα viral της επικαιρότητας, μέχρι showbiz, gossip και rap & trap από Ελλάδα και εξωτερικό. 🌎🔥\n\nΕσείς σχολιάζετε, εμείς… τα λέμε στον αέρα! 💬📻",
-    tags: ["News", "Gossip", "RapTrap", "Viral"],
-    image: "/shows/akoume-kai-den-krinoume.jpg"
+    id: "show-coohsins",
+    title: "(Cooh)sins",
+    host: "(Cooh)sins",
+    description: "Ένα doomcore yaoi fanfic 3 φυλων που μιλανε για anime video games μουσικη ταινιες. Η εκπομπη περιεχει πολύ larp. Everything everywhere all at once.",
+    tags: ["Anime", "VideoGames", "Music", "Movies", "LARP"],
+    image: "/shows/coohsins.png"
   },
   {
     id: "show-gkomenes-fanky",
